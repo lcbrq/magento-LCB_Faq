@@ -2,6 +2,8 @@
 
 class LCB_Faq_Adminhtml_CatalogCategoryFaqController extends Mage_Adminhtml_Controller_Action
 {
+    public const ADMIN_RESOURCE = 'catalog/categories';
+
     protected function _initItem()
     {
         $id = (int)$this->getRequest()->getParam('id');

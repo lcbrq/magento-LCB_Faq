@@ -2,6 +2,10 @@
 
 Frequently Asked Questions plugin for Magento 1 / OpenMage with multistore support
 
+## 1.8.6
+
+- Declare missing ACL check on category FAQ
+
 ## 1.8.5
 
 - Fix issue with active menu state and translation adjustments
